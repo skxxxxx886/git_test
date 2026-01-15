@@ -30,6 +30,15 @@ public class tree {
         preorder(root.right,result);
     }
 
+    private void aforder(TreeNode root, List<Integer> result) {
+        if(root == null){
+            return;
+        }
+        aforder(root.left,result);
+        aforder(root.right,result);
+        result.add(root.val);
+    }
+
     //二叉树的最大深度
     public int maxDepth(TreeNode root){
         if(root==null){
