@@ -20,6 +20,16 @@ public class tree {
         result.add(root.val);
         inorder(root.right,result);
     }
+
+    private void preorder(TreeNode root, List<Integer> result) {
+        if(root == null){
+            return;
+        }
+        result.add(root.val);
+        preorder(root.left,result);
+        preorder(root.right,result);
+    }
+
     //二叉树的最大深度
     public int maxDepth(TreeNode root){
         if(root==null){
